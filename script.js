@@ -10,11 +10,11 @@ const CONFIG = {
    CHARACTER BUILDER — setiap mood menggunakan foto figurine
    ============================================================ */
 const MOOD_PHOTOS = {
-  normal: "foto2.PNG",   // coffee boy — chill, santai
-  curious: "foto4.PNG",  // beanie girl — curious, tertanya-tanya
-  happy: "foto5.PNG",    // bear boy — happy, excited!
-  angry: "foto1.PNG",    // red hood TNT — marah!
-  arms: "foto3.PNG",     // box monster — tangan ke atas!
+  normal: "foto2.png",   // coffee boy — chill, santai
+  curious: "foto4.png",  // beanie girl — curious, tertanya-tanya
+  happy: "foto5.png",    // bear boy — happy, excited!
+  angry: "foto1.png",    // red hood TNT — marah!
+  arms: "foto3.png",     // box monster — tangan ke atas!
 };
 
 function buildCat(mood) {
